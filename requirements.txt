@@ -6,3 +6,5 @@ matplotlib
 torch
 transformers
 sentencepiece
+streamlit
+plotly

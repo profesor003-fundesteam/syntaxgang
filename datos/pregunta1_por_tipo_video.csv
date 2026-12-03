@@ -1,0 +1,4 @@
+macro_tipo_video,total_comentarios,polaridad_media,polaridad_std,intensidad_media,pct_negativo,pct_neutro,pct_positivo,likes_promedio
+Demostración / Entretenimiento,1021,-0.3446,0.5081,0.6783,55.6317,31.048,13.3203,6.9706
+Informativo / Educativo / Prevención,1779,-0.2435,0.563,0.6952,51.321,28.8926,19.7864,4.8578
+Noticia / Caso Real,1627,-0.3979,0.5326,0.7351,62.3848,22.6183,14.9969,2.6706

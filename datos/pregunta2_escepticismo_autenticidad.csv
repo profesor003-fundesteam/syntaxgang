@@ -1,0 +1,5 @@
+postura_autenticidad,total_comentarios,porcentaje_corpus,polaridad_media,intensidad_media,pct_negativo,pct_neutro,pct_positivo,likes_promedio
+Aceptación implícita (sin duda explícita),3764,85.02,-0.2911,0.6963,53.0818,29.1977,17.7205,4.5284
+Escepticismo / Duda de autenticidad,433,9.78,-0.6124,0.7859,85.2194,9.4688,5.3118,5.4018
+Confianza cautelosa / Verificación,190,4.29,-0.2723,0.7107,53.1579,25.2632,21.5789,3.4684
+Escepticismo + Verificación crítica,40,0.9,-0.4937,0.7216,70.0,27.5,2.5,1.525
