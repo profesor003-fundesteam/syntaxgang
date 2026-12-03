@@ -1,0 +1,6 @@
+tema_clave,categoria,menciones,porcentaje_corpus,pct_negativo,pct_neutro,pct_positivo,sentiment_score_medio,sentiment_magnitude_media,likes_promedio
+suplantacion_fraude,Suplantación y Fraude,524,11.84,75.38,14.5,10.11,-0.5258,0.7803,7.03
+duda_escepticismo,Duda y Escepticismo,473,10.68,83.93,10.99,5.07,-0.6024,0.7805,5.07
+clonacion_voz_video,Clonación de Voz/Video,349,7.88,71.35,20.63,8.02,-0.4594,0.7228,4.12
+etica_impacto_social,Ética e Impacto Social,289,6.53,82.7,11.07,6.23,-0.6436,0.8276,3.5
+prevencion_verificacion,Prevención y Verificación,230,5.2,56.09,25.65,18.26,-0.3108,0.7126,3.13
