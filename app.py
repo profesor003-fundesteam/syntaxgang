@@ -699,17 +699,31 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-busqueda = st.text_input(
-    "Buscar por palabra o expresión en el corpus (ej. 'voz', 'clon', 'fake',"
-    " 'banco', 'palabra clave'):"
-)
+col_b1, col_b2 = st.columns([2, 1])
+with col_b1:
+  busqueda = st.text_input(
+      "Buscar por palabra o expresión en el corpus (ej. 'voz', 'clon', 'fake',"
+      " 'banco'):"
+  )
+with col_b2:
+  videos_lista = ["Todos los videos"] + sorted(
+      df_filtrado["titulo_video"].dropna().unique().tolist()
+  )
+  video_sel = st.selectbox("Filtrar por video específico:", videos_lista)
+
 df_muestra = df_filtrado
+if video_sel != "Todos los videos":
+  df_muestra = df_muestra[df_muestra["titulo_video"] == video_sel]
+
 if busqueda.strip():
   df_muestra = df_muestra[
       df_muestra["comentario_limpio"].str.contains(
           busqueda.strip(), case=False, na=False
       )
   ]
+
+# Ordenar por likes para mostrar comentarios destacados de distintos videos primero
+df_muestra = df_muestra.sort_values(by="likes_comentario", ascending=False)
 
 st.caption(f"Mostrando hasta 100 de **{len(df_muestra):,}** coincidencias.")
 cols_mostrar = [
